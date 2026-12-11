@@ -1,0 +1,8 @@
+{
+  "name": "RekodNiaga Pro",
+  "description": "Sistem rekod jualan harian, pengiraan tunai, laporan untung rugi, dan penyelarasan automatik ke Google Drive serta Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

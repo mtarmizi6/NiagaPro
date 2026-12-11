@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">RekodNiaga Pro</string>
+    <string name="app_subtitle">Sistem Rekod Jualan Harian &amp; Google Sheets</string>
+    <string name="tab_daily_entry">Rekod Harian</string>
+    <string name="tab_history_analytics">Laporan &amp; Sejarah</string>
+    <string name="tab_categories">Kategori &amp; Gaji</string>
+    <string name="tab_settings_sheets">Sheet &amp; Tema</string>
+    <string name="btn_submit_data">SUBMIT DATA</string>
+    <string name="status_success">STATUS: BERJAYA</string>
+    <string name="status_pending_sync">STATUS: DISIMPAN (OFFLINE)</string>
+    <string name="label_day">Hari</string>
+    <string name="label_category">Kategori</string>
+    <string name="label_current_data">Data Semasa</string>
+    <string name="label_update_data">Kemaskini Data</string>
+    <string name="label_gross_sales">Jumlah Jualan</string>
+    <string name="label_total_expenses">Jumlah Kos &amp; Gaji</string>
+    <string name="label_net_profit">Untung Bersih</string>
+    <string name="share_whatsapp">Kongsi WhatsApp</string>
+    <string name="export_csv">Eksport CSV</string>
+    <string name="export_pdf">Eksport PDF</string>
+    <string name="create_new_month_sheet">Buat Sheet Bulan Baru</string>
+    <string name="google_sign_in">Log Masuk Google</string>
+    <string name="sync_google_sheet">Sync Google Sheet</string>
+</resources>
